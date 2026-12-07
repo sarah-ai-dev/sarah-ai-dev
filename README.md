@@ -59,12 +59,48 @@ I’m interested in building practical AI solutions and exploring how machine le
 - [Python Habit Tracker](REPOSITORY-LINK)
 - [Fitness Chatbot](REPOSITORY-LINK)
 
-## 📜 Certifications & Learning
+## 🏆 Certifications & Professional Development
 
-- IBM Granite Professional Certifications
-- IBM AI Fundamentals Guided Learning & Capstone
-- Python Language Fundamentals
-- AI Concepts and Advanced Applications
+### 🤖 Artificial Intelligence & Data Science
+- Fundamentals of Artificial Intelligence — SDAIA (2025)
+- Artificial Intelligence Concepts and Advanced Applications — SDAIA (2025)
+- Artificial Intelligence Fundamentals — IBM (2025)
+- Artificial Intelligence Fundamentals with Capstone Project — IBM (2025)
+- Artificial Intelligence Fundamentals Guided Learning with Capstone — IBM SkillsBuild (2025)
+- Python Language Fundamentals — United Latino Students Association
+- Big Data — HRDF (2 Hours)
+- AI Security — HRDF (1 Hour)
+
+### 💜 IBM Granite & Generative AI
+- Data Classification and Summarization Using IBM Granite
+- Data Summarization Using IBM Granite
+- Code Generation and Optimization Using IBM Granite
+- IBM Granite Models for Software Development
+- Using Generative AI for Software Development
+
+### 💻 Programming & Development
+- Game Programming — HRDF (10 Hours)
+- GenAI in Game Development — HRDF (8 Hours)
+- Web Application Development — HRDF (2 Hours)
+
+### 📊 Project Management & Entrepreneurship
+- Introduction to Project Management Professional with Artificial Intelligence — Creativity House (2025)
+- IT Project Management — HRDF (1 Hour)
+- AI and Entrepreneurship — HRDF (1 Hour)
+
+### 🛠️ Microsoft & Digital Tools
+- Excel Program — HRDF (6 Hours)
+- PowerPoint Program — HRDF (4 Hours)
+- Word Program — HRDF (3 Hours)
+- Outlook Program — HRDF (2 Hours)
+- Technical Tools – Learning Path — HRDF (12 Hours)
+
+### 🎨 Additional Skills & Workshops
+- Artistic Production of Digital Video — HRDF (4 Hours)
+- LinkedIn Workshop — HRDF (2026)
+- Job Search Methods Workshop — HRDF (2026)
+- Interview Success Workshop — HRDF (2026)
+-
 
 ## 🤝 Let's Connect
 
